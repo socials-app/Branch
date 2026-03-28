@@ -1,0 +1,22 @@
+{
+  "project": "Branch",
+  "version": "0.1.1",
+  "routing": {
+    "analysis": "gemini_flash",
+    "architecture": "claude",
+    "code": "gpt",
+    "optimization": "claude"
+  },
+  "thinking": {
+    "mode_mapping": {
+      "1-3": "LOW",
+      "4-7": "MEDIUM",
+      "8-10": "HIGH"
+    },
+    "decision_threshold": 5
+  },
+  "rules": {
+    "complexity_threshold": 7,
+    "cost_sensitive": true
+  }
+}
